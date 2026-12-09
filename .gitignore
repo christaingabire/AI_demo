@@ -1,0 +1,19 @@
+# Python environment (rebuilt from uv.lock, so never commit it)
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Quarto temporary files
+.quarto/
+*_files/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Note: docs/ is NOT ignored: it holds the published report for GitHub Pages.

@@ -1,0 +1,41 @@
+---
+title: "How Temperature Affects Otters"
+author: "Christa Ingabire"
+date: today
+format:
+  html:
+    toc: true
+    embed-resources: true
+jupyter: python3
+execute:
+  echo: false
+  warning: false
+---
+
+## Summary
+
+*A short summary of the question, the method and the main result.*
+
+## Introduction
+
+*Why the effect of temperature on otters matters, and the research question.*
+
+## Methods
+
+### Data
+
+*Where the data comes from, who collected it, and what each column means.*
+
+### Analysis
+
+*How the data was cleaned and which model was used.*
+
+## Results
+
+*Figures and tables from `results/`, with a sentence explaining each.*
+
+## Discussion
+
+*What the results mean, the limitations of the analysis, and next steps.*
+
+## References

@@ -1,4 +1,11 @@
-MIT License
+# Licenses
+
+This project uses two licenses:
+
+- **Code** (everything except the report): the MIT License
+- **Report** (`reports/` and the rendered report in `docs/`): CC BY-NC-ND 4.0
+
+## Code: MIT License
 
 Copyright (c) 2026 Christa Ingabire
 
@@ -19,3 +26,20 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Report: CC BY-NC-ND 4.0
+
+Copyright (c) 2026 Christa Ingabire
+
+The report is licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License.
+
+You may share the report (copy and redistribute it in any medium or format), under these terms:
+
+- **Attribution:** you must give appropriate credit, provide a link to the license,
+  and indicate if changes were made.
+- **NonCommercial:** you may not use the material for commercial purposes.
+- **NoDerivatives:** if you remix, transform, or build upon the material,
+  you may not distribute the modified material.
+
+Full license text: <https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode>
